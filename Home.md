@@ -1,0 +1,1 @@
+[powershell data](https://github.com/janikvonrotz/awesome-powershell)
